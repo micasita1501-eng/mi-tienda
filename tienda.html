@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda de Recuerdos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>?? Tienda de Recuerdos Personalizados</h1>
+
+  <div class="product-gallery">
+    <img src="abrazos-de-madera.jpg" alt="Abrazos de Madera" onclick="addToCart('Abrazos de Madera')">
+    <img src="recuerdo-eterno.jpg" alt="Recuerdo Eterno" onclick="addToCart('Recuerdo Eterno')">
+    <img src="sonrisa-guardada.jpg" alt="Sonrisa Guardada" onclick="addToCart('Sonrisa Guardada')">
+  </div>
+
+  <div id="cart">
+    <h3>?? Carrito</h3>
+    <ul id="cart-items"></ul>
+  </div>
+
+  <script src="carrito.js"></script>
+</body>
+</html>

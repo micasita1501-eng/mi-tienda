@@ -1,0 +1,22 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff8f0;
+  color: #333;
+}
+.product-gallery img {
+  width: 180px;
+  margin: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.product-gallery img:hover {
+  transform: scale(1.05);
+}
+#cart {
+  margin-top: 30px;
+  background: #fef3e2;
+  padding: 15px;
+  border-radius: 10px;
+}
